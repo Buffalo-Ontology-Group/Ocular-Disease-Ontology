@@ -1,0 +1,628 @@
+old_iri	new_id	label	kind	label_generated
+http://purl.obolibrary.org/obo/ODO_0000001	OCDO:0000001	ciliary block glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000002	OCDO:0000002	familial juvenile macular degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000003	OCDO:0000003	pellucid marginal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000005	OCDO:0000005	ischemic optic neuropathy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000006	OCDO:0000006	glaucoma secondary to severe chemical burns of the eye	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000007	OCDO:0000007	episcleritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000008	OCDO:0000008	eversion of lacrimal punctum	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000009	OCDO:0000009	necrotizing scleritis without inflammation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000010	OCDO:0000010	necrotizing scleritis with inflammation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000011	OCDO:0000011	X-linked retinoschisis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000012	OCDO:0000012	keratoconus	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000013	OCDO:0000013	immature cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000015	OCDO:0000015	chronic inflammation of lacrimal passage	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000018	OCDO:0000018	aphakic pupillary block	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000020	OCDO:0000020	stenosis of lacrimal passage	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000021	OCDO:0000021	lacrimal apparatus disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000022	OCDO:0000022	phacogenic glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000023	OCDO:0000023	ciliary body disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000024	OCDO:0000024	granulomatous inflammation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000026	OCDO:0000026	endogenous granulomatous inflammation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000028	OCDO:0000028	epiphora due to excess lacrimation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000029	OCDO:0000029	glaucoma associated with hereditary or familial diseases	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000030	OCDO:0000030	peripheral snowflake retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000031	OCDO:0000031	superimposed on chronic open-angle closure glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000033	OCDO:0000033	dominant optic atrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000034	OCDO:0000034	developmental glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000035	OCDO:0000035	glaucoma associated with intraocular tumors	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000036	OCDO:0000036	Fleck dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000037	OCDO:0000037	uveitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000038	OCDO:0000038	uveal disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000039	OCDO:0000039	dacryoadenitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000040	OCDO:0000040	primary congenital glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000042	OCDO:0000042	cone-rod dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000043	OCDO:0000043	alpha-chymotrypsin glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000045	OCDO:0000045	acute inflammation of lacrimal passage	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000046	OCDO:0000046	phacoanaphylactic glaucoma secondary to rupture of lens capsule	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000048	OCDO:0000048	Behr syndrome	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000049	OCDO:0000049	acute dacryocystitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000053	OCDO:0000053	snowflake retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000055	OCDO:0000055	retinoschisis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000058	OCDO:0000058	toxic glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000060	OCDO:0000060	optic neuropathy disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000062	OCDO:0000062	proliferative vitreoretinopathy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000063	OCDO:0000063	epithelial and subepithelial dystrophies	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000064	OCDO:0000064	chronic dacryocystitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000065	OCDO:0000065	myopic chorioretinal atrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000067	OCDO:0000067	cystoid macular retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000068	OCDO:0000068	Parinaud syndrome	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000069	OCDO:0000069	Argyll Robertson pupil	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000070	OCDO:0000070	primary angle-closure glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000074	OCDO:0000074	acute canaliculitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000075	OCDO:0000075	optic neuritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000076	OCDO:0000076	Leber hereditary optic neuropathy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000078	OCDO:0000078	deafmutism-retinal degeneration syndrome	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000080	OCDO:0000080	snail-track retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000081	OCDO:0000081	conjunctivitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000082	OCDO:0000082	vitreous syneresis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000083	OCDO:0000083	nutritional optic neuropathies	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000084	OCDO:0000084	posterior lens luxation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000086	OCDO:0000086	Fuchs heterochromic iridocyclitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000087	OCDO:0000087	Fuchs endothelial dystrophy 4	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000088	OCDO:0000088	Fuchs endothelial dystrophy 1	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000089	OCDO:0000089	glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000090	OCDO:0000090	retinal drusen	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000091	OCDO:0000091	aniridia	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000092	OCDO:0000092	Fuchs endothelial dystrophy 6	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000093	OCDO:0000093	keratoconjunctivitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000094	OCDO:0000094	corneal dystrophies	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000096	OCDO:0000096	posterior staphyloma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000097	OCDO:0000097	peripheral retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000098	OCDO:0000098	lacrimal passage granuloma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000100	OCDO:0000100	exudative retinoschisis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000101	OCDO:0000101	acute angle-closure glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000102	OCDO:0000102	chronic lacrimal gland enlargement	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000103	OCDO:0000103	iritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000104	OCDO:0000104	Morgagnian cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000105	OCDO:0000105	myotonic cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000106	OCDO:0000106	dacryocystocele	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000107	OCDO:0000107	corticosteroid induced glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000108	OCDO:0000108	nuclear senile cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000109	OCDO:0000109	prolapse of lacrimal gland	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000110	OCDO:0000110	cortical senile cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000113	OCDO:0000113	Grayson-Wilbrandt corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000114	OCDO:0000114	familial pseudoinflammatory macular degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000116	OCDO:0000116	subepithelial mucinous corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000118	OCDO:0000118	compressive optic neuropathy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000121	OCDO:0000121	vitreal disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000122	OCDO:0000122	postsurgical glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000123	OCDO:0000123	exogenous granulomatous inflammation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000124	OCDO:0000124	lattice corneal dystrophy type 1	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000125	OCDO:0000125	wet senile macular retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000126	OCDO:0000126	primary open-angle glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000127	OCDO:0000127	lattice corneal dystrophy type 2	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000128	OCDO:0000128	lattice corneal dystrophy type 3	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000129	OCDO:0000129	absolute glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000133	OCDO:0000133	vitreous detachment	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000136	OCDO:0000136	dry eye syndrome	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000139	OCDO:0000139	equatorial staphyloma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000142	OCDO:0000142	chronic dacryoadenitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000143	OCDO:0000143	familial macular degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000144	OCDO:0000144	secondary glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000145	OCDO:0000145	retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000147	OCDO:0000147	granular corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000148	OCDO:0000148	mitochondrial optic neuropathy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000149	OCDO:0000149	Bowman layer dystrophies	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000150	OCDO:0000150	sudden acquired retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000151	OCDO:0000151	Descemet membrane and endothelial dystrophies	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000152	OCDO:0000152	staphyloma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000153	OCDO:0000153	pupil disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000155	OCDO:0000155	glaucoma associated with essential iris atrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000156	OCDO:0000156	bullous keratopathy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000157	OCDO:0000157	infiltrative optic neuropathy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000158	OCDO:0000158	hyphema	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000159	OCDO:0000159	diffuse scleritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000161	OCDO:0000161	pigmentary glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000163	OCDO:0000163	Lisch epithelial dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000164	OCDO:0000164	glaucoma secondary to intraocular hemorrhage	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000165	OCDO:0000165	stenosis of lacrimal sac	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000166	OCDO:0000166	central cloudy dystrophy of Francois	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000167	OCDO:0000167	macular degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000168	OCDO:0000168	drug-induced glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000169	OCDO:0000169	familial foveal retinoschisis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000170	OCDO:0000170	intercalary staphyloma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000171	OCDO:0000171	Meesmann corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000172	OCDO:0000172	neovascular glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000174	OCDO:0000174	macular corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000175	OCDO:0000175	lens subluxation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000177	OCDO:0000177	posterior amorphous corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000179	OCDO:0000179	corneal disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000180	OCDO:0000180	anterior scleritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000182	OCDO:0000182	uveitic glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000185	OCDO:0000185	stenosis of lacrimal punctum	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000186	OCDO:0000186	anterior lens luxation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000188	OCDO:0000188	posterior keratoconus	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000189	OCDO:0000189	diabetic cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000190	OCDO:0000190	anterior ischemic optic neuropathy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000192	OCDO:0000192	anterior lens subluxation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000194	OCDO:0000194	low-tension glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000196	OCDO:0000196	GLC1A	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000197	OCDO:0000197	Horner's syndrome	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000198	OCDO:0000198	intermittent angle-closure glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000199	OCDO:0000199	scleritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000200	OCDO:0000200	vitreous abscess	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000201	OCDO:0000201	intermediate uveitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000203	OCDO:0000203	dry senile macular retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000204	OCDO:0000204	retinal lattice degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000205	OCDO:0000205	posterior scleritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000207	OCDO:0000207	nodular scleritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000208	OCDO:0000208	cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000209	OCDO:0000209	infantile glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000210	OCDO:0000210	gelatinous drop-like corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000212	OCDO:0000212	angle recession glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000213	OCDO:0000213	uveal cancer	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000214	OCDO:0000214	iris disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000216	OCDO:0000216	ciliary staphyloma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000217	OCDO:0000217	glaucoma associated with retinal detachments	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000218	OCDO:0000218	posterior lens subluxation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000219	OCDO:0000219	primary glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000220	OCDO:0000220	posterior polar cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000223	OCDO:0000223	epithelial recurrent erosion dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000226	OCDO:0000226	necrotizing scleritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000227	OCDO:0000227	Schnyder corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000228	OCDO:0000228	toxic optic neuropathies	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000229	OCDO:0000229	hemolytic glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000230	OCDO:0000230	Thiel-Behnke dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000231	OCDO:0000231	posterior uveitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000232	OCDO:0000232	simple episcleritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000233	OCDO:0000233	angle-closure glaucoma with mature cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000234	OCDO:0000234	X-linked endothelial corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000235	OCDO:0000235	chronic canaliculitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000238	OCDO:0000238	reticular degenerative retinoschisis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000239	OCDO:0000239	pre-Descemet corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000240	OCDO:0000240	granular corneal dystrophy type 2	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000242	OCDO:0000242	granular corneal dystrophy type 3	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000243	OCDO:0000243	granular corneal dystrophy type 1	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000244	OCDO:0000244	phlegmonous dacryocystitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000245	OCDO:0000245	acquired tear duct stenosis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000246	OCDO:0000246	lens luxation	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000248	OCDO:0000248	Fuchs endothelial dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000249	OCDO:0000249	lens disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000250	OCDO:0000250	xerophthalmia	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000251	OCDO:0000251	anterior uveitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000252	OCDO:0000252	glaucomatous retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000254	OCDO:0000254	phacolytic glaucoma due to phacotoxic meshwork blockage	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000255	OCDO:0000255	secondary lacrimal atrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000256	OCDO:0000256	scleral disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000257	OCDO:0000257	posterior polymorphous dystrophy type 1	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000259	OCDO:0000259	typical degenerative retinoschisis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000260	OCDO:0000260	posterior polymorphous dystrophy type 3	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000261	OCDO:0000261	retinal disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000262	OCDO:0000262	posterior polymorphous dystrophy type 2	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000263	OCDO:0000263	age-related macular degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000264	OCDO:0000264	posterior ischemic optic neuropathy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000267	OCDO:0000267	inflammatory glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000269	OCDO:0000269	congenital endothelial dystrophy type 1	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000270	OCDO:0000270	congenital endothelial dystrophy type 2	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000273	OCDO:0000273	stromal dystrophies	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000274	OCDO:0000274	exfoliation glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000276	OCDO:0000276	epithelial basement membrane dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000277	OCDO:0000277	congenital stromal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000278	OCDO:0000278	Mikulicz disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000281	OCDO:0000281	lacrimal duct obstruction	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000283	OCDO:0000283	traumatic glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000286	OCDO:0000286	hereditary optic neuropathies	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000288	OCDO:0000288	hereditary polymorphous posterior corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000289	OCDO:0000289	ocular disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000291	OCDO:0000291	tetanic cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000293	OCDO:0000293	congenital aphakia	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000294	OCDO:0000294	interstitial keratitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000295	OCDO:0000295	epiphora due to insufficient drainage	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000297	OCDO:0000297	senile cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000298	OCDO:0000298	internal ophthalmoplegia	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000299	OCDO:0000299	multifocal retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000301	OCDO:0000301	subluxation of lens	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000302	OCDO:0000302	choroid disease	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000303	OCDO:0000303	anterior staphyloma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000304	OCDO:0000304	acute dacryoadenitis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000306	OCDO:0000306	congenital retinoschisis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000307	OCDO:0000307	glaucoma of miscellaneous origin	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000308	OCDO:0000308	posterior polymorphous dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000309	OCDO:0000309	primary lacrimal atrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000310	OCDO:0000310	tractional retinoschisis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000312	OCDO:0000312	paving stone retinal degeneration	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000314	OCDO:0000314	chronic angle-closure glaucoma	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000315	OCDO:0000315	degenerative retinoschisis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000316	OCDO:0000316	lattice corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000317	OCDO:0000317	nodular episcleritis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000319	OCDO:0000319	mature cataract	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000320	OCDO:0000320	Adie syndrome	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000321	OCDO:0000321	retinitis pigmentosa	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000322	OCDO:0000322	excessive tearing	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000323	OCDO:0000323	ectopia lentis	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO_0000324	OCDO:0000324	Reis-Bucklers corneal dystrophy	ODO numeric	false
+http://purl.obolibrary.org/obo/ODO#'endothelium_disorder'	OCDO:0000325	endothelium disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#Bowman_layer_disorder	OCDO:0000326	Bowman layer disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#Coats_disease	OCDO:0000327	Coats disease	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1B	OCDO:0000328	GLC1B	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1C	OCDO:0000329	GLC1C	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1D	OCDO:0000330	GLC1D	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1E	OCDO:0000331	GLC1E	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1F	OCDO:0000332	GLC1F	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1G	OCDO:0000333	GLC1G	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1H	OCDO:0000334	GLC1H	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1I	OCDO:0000335	GLC1I	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1J	OCDO:0000336	GLC1J	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1K	OCDO:0000337	GLC1K	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1L	OCDO:0000338	GLC1L	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1M	OCDO:0000339	GLC1M	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1N	OCDO:0000340	GLC1N	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1O	OCDO:0000341	GLC1O	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC1P	OCDO:0000342	GLC1P	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC3A	OCDO:0000343	GLC3A	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC3B	OCDO:0000344	GLC3B	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC3C	OCDO:0000345	GLC3C	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#GLC3D	OCDO:0000346	GLC3D	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#coloboma_of_lens	OCDO:0000347	coloboma of lens	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#coloboma_of_retina	OCDO:0000348	coloboma of retina	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#corneal_disorder	OCDO:0000349	corneal disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#corneal_stroma_disorder	OCDO:0000350	corneal stroma disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#descemet_membrane_disorder	OCDO:0000351	Descemet membrane disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#epithelium_disorder	OCDO:0000352	epithelium disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#ghost_cell_glaucoma	OCDO:0000353	ghost cell glaucoma	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#hereditary_choroidal_diseases	OCDO:0000354	hereditary choroidal disease	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#inflammation_of_lacrimal_passage	OCDO:0000355	inflammation of lacrimal passage	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#keratoglobus	OCDO:0000356	keratoglobus	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#lacrimal_apparatus_disorder	OCDO:0000357	lacrimal apparatus disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#lens_disorder	OCDO:0000358	lens disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#neoplasms	OCDO:0000359	neoplasm	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#ocular_disorder	OCDO:0000360	ocular disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#pupil_disorder	OCDO:0000361	pupil disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#retinal_disorder	OCDO:0000362	retinal disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#scleral_disorder	OCDO:0000363	scleral disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#scleromalacia_perforans	OCDO:0000364	scleromalacia perforans	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#uveal_disorder	OCDO:0000365	uveal disorder	ODO name-based	false
+http://purl.obolibrary.org/obo/ODO#vitreal_disorder	OCDO:0000366	vitreal disorder	ODO name-based	false
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#diabetic_retinopathy	OCDO:0000367	diabetic retinopathy	2015 placeholder	false
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestaiton_of_stevens-johnson_syndrome	OCDO:0000368	manifestation of Stevens-Johnson syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_acne_rosacea	OCDO:0000369	manifestation of acne rosacea	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_actinomyces	OCDO:0000370	manifestation of actinomyces	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_addisons_disease	OCDO:0000371	manifestation of Addison disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_albinism	OCDO:0000372	manifestation of albinism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_albrights_disease	OCDO:0000373	manifestation of Albright disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_alcoholism	OCDO:0000374	manifestation of alcoholism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_alkaptonuria	OCDO:0000375	manifestation of alkaptonuria	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_alports_syndrome	OCDO:0000376	manifestation of Alport syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_amyloidosis	OCDO:0000377	manifestation of amyloidosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_anemia	OCDO:0000378	manifestation of anemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_angiomatosis_retinae	OCDO:0000379	manifestation of angiomatosis retinae	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_ankylosing_spondylitis	OCDO:0000380	manifestation of ankylosing spondylitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_aortic_arch_syndrome	OCDO:0000381	manifestation of aortic arch syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_apert_syndrome	OCDO:0000382	manifestation of Apert syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_arterial_spasm	OCDO:0000383	manifestation of arterial spasm	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_arteriosclerosis	OCDO:0000384	manifestation of arteriosclerosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_asthma	OCDO:0000385	manifestation of asthma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_ataxia_telangiectasia	OCDO:0000386	manifestation of ataxia telangiectasia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_atopic_dermatitis	OCDO:0000387	manifestation of atopic dermatitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_azotemia	OCDO:0000388	manifestation of azotemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_behcets_disease	OCDO:0000389	manifestation of Behcet disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_bronchiectasis	OCDO:0000390	manifestation of bronchiectasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_bronchogenic_carcinoma	OCDO:0000391	manifestation of bronchogenic carcinoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_brucellosis	OCDO:0000392	manifestation of brucellosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_candida_albicans	OCDO:0000393	manifestation of Candida albicans	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_carcinoma	OCDO:0000394	manifestation of carcinoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cardia_myxoma	OCDO:0000395	manifestation of cardiac myxoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cardiovascular_disease	OCDO:0000396	manifestation of cardiovascular disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_carotid_artery_disease	OCDO:0000397	manifestation of carotid artery disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_central_retinal_artery_occlusion	OCDO:0000398	manifestation of central retinal artery occlusion	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cestode_and_nematode_infection	OCDO:0000399	manifestation of cestode and nematode infection	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_chedial-higashi_syndrome	OCDO:0000400	manifestation of Chediak-Higashi syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_chromosomal_disorder_and_genetic_syndrome	OCDO:0000401	manifestation of chromosomal disorder and genetic syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cicatricial_pemphigoid	OCDO:0000402	manifestation of cicatricial pemphigoid	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_ciliopathic_genetic_syndrome	OCDO:0000403	manifestation of ciliopathic genetic syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_coccidoidmycosis	OCDO:0000404	manifestation of coccidioidomycosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_collagen_disease	OCDO:0000405	manifestation of collagen disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_conradis_syndrome	OCDO:0000406	manifestation of Conradi syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cranial_arteritis	OCDO:0000407	manifestation of cranial arteritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_craniofacial_syndrome	OCDO:0000408	manifestation of craniofacial syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cri-du_chat_syndrome	OCDO:0000409	manifestation of cri-du-chat syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_crohns_disease	OCDO:0000410	manifestation of Crohn disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cryptococcus	OCDO:0000411	manifestation of cryptococcus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cushings_disease	OCDO:0000412	manifestation of Cushing disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cystic_fibrosis_of_the_pancreas	OCDO:0000413	manifestation of cystic fibrosis of the pancreas	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cysticercosis	OCDO:0000414	manifestation of cysticercosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cystinosis	OCDO:0000415	manifestation of cystinosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_cytomegalic_inclusion_disease	OCDO:0000416	manifestation of cytomegalic inclusion disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_deletion_of_chromosome_18	OCDO:0000417	manifestation of deletion of chromosome 18	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_deletion_of_long_arm_of_chromosome_18	OCDO:0000418	manifestation of deletion of long arm of chromosome 18	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_dermatomyositis	OCDO:0000419	manifestation of dermatomyositis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_diabetes_millitus	OCDO:0000420	manifestation of diabetes mellitus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_diptheria	OCDO:0000421	manifestation of diphtheria	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_echinococcosis	OCDO:0000422	manifestation of echinococcosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_ehlers-danlos_syndrome	OCDO:0000423	manifestation of Ehlers-Danlos syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_emboli_and_thrombi	OCDO:0000424	manifestation of emboli and thrombi	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_emhysema	OCDO:0000425	manifestation of emphysema	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_encephalotrigeminal_angiomatosis	OCDO:0000426	manifestation of encephalotrigeminal angiomatosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_endocarditis	OCDO:0000427	manifestation of endocarditis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_endocrine_disease	OCDO:0000428	manifestation of endocrine disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_epidemic_keratoconjunctivitis	OCDO:0000429	manifestation of epidemic keratoconjunctivitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_epidermis_bullosa	OCDO:0000430	manifestation of epidermolysis bullosa	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_erythema_multiforme	OCDO:0000431	manifestation of erythema multiforme	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_fabrys_disease	OCDO:0000432	manifestation of Fabry disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_facial_deformity_syndrome	OCDO:0000433	manifestation of facial deformity syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_galactosemia	OCDO:0000434	manifestation of galactosemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_gastrointestinal_and_nutritional_disorder	OCDO:0000435	manifestation of gastrointestinal and nutritional disorder	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_gauchers_disease	OCDO:0000436	manifestation of Gaucher disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_goltz-gorlin_syndrome	OCDO:0000437	manifestation of Goltz-Gorlin syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_gonorrhea	OCDO:0000438	manifestation of gonorrhea	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_gout	OCDO:0000439	manifestation of gout	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_granulomatosis_with_polyangiitis	OCDO:0000440	manifestation of granulomatosis with polyangiitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_hematologic_disease	OCDO:0000441	manifestation of hematologic disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_hemochromatosis	OCDO:0000442	manifestation of hemochromatosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_hereditary_telangiectasia	OCDO:0000443	manifestation of hereditary telangiectasia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_herpes_simplex	OCDO:0000444	manifestation of herpes simplex	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_herpes_zoster	OCDO:0000445	manifestation of herpes zoster	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_histiocytosis	OCDO:0000446	manifestation of histiocytosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_histoplasmosis	OCDO:0000447	manifestation of histoplasmosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_homocystinuria	OCDO:0000448	manifestation of homocystinuria	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_human_immunodeficiency_virus	OCDO:0000449	manifestation of human immunodeficiency virus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_hyperparathyroidism	OCDO:0000450	manifestation of hyperparathyroidism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_hypertension	OCDO:0000451	manifestation of hypertension	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_hyperthyroidism	OCDO:0000452	manifestation of hyperthyroidism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_hypervitaminosis_A_B_and_D	OCDO:0000453	manifestation of hypervitaminosis A B and D	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_hypoparathyroidism	OCDO:0000454	manifestation of hypoparathyroidism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_hypothyroidism	OCDO:0000455	manifestation of hypothyroidism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_ichthyosis	OCDO:0000456	manifestation of ichthyosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_inclusion_conjunctivitis	OCDO:0000457	manifestation of inclusion conjunctivitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_incontinentia_pigmenti	OCDO:0000458	manifestation of incontinentia pigmenti	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_infectious_mononucleosis	OCDO:0000459	manifestation of infectious mononucleosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_influenza	OCDO:0000460	manifestation of influenza	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_leprosy	OCDO:0000461	manifestation of leprosy	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_leukemia	OCDO:0000462	manifestation of leukemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_lipidoses	OCDO:0000463	manifestation of lipidoses	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_liver_disease	OCDO:0000464	manifestation of liver disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_loiasis	OCDO:0000465	manifestation of loiasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_lowes_syndrome	OCDO:0000466	manifestation of Lowe syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_lyme_disease	OCDO:0000467	manifestation of Lyme disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_lymphogranuloma_venereum	OCDO:0000468	manifestation of lymphogranuloma venereum	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_lymphoma	OCDO:0000469	manifestation of lymphoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_malaria	OCDO:0000470	manifestation of malaria	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_malnutrition	OCDO:0000471	manifestation of malnutrition	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_marfans_syndrome	OCDO:0000472	manifestation of Marfan syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_metabolic_disorder	OCDO:0000473	manifestation of metabolic disorder	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_metastatic_fungal_endophthalmitis	OCDO:0000474	manifestation of metastatic fungal endophthalmitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_monosomy-g_syndrome	OCDO:0000475	manifestation of monosomy-g syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_mucopolycaccharidosis	OCDO:0000476	manifestation of mucopolysaccharidosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_mudullary_cystic_disease	OCDO:0000477	manifestation of medullary cystic disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_mups	OCDO:0000478	manifestation of mumps	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_muscular_dystrophy_disorder	OCDO:0000479	manifestation of muscular dystrophy disorder	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_musculoskeletal_disease	OCDO:0000480	manifestation of musculoskeletal disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_myasthenia_gravis	OCDO:0000481	manifestation of myasthenia gravis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_myxoma	OCDO:0000482	manifestation of myxoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_neoplastic_disease	OCDO:0000483	manifestation of neoplastic disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_nephrotic_syndrome	OCDO:0000484	manifestation of nephrotic syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_neurofibromatosis	OCDO:0000485	manifestation of neurofibromatosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_nevus_of_ota	OCDO:0000486	manifestation of nevus of Ota	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_niemann-pick_disease	OCDO:0000487	manifestation of Niemann-Pick disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_onchocerciassis	OCDO:0000488	manifestation of onchocerciasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_osteogenesis_imperfecta	OCDO:0000489	manifestation of osteogenesis imperfecta	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_pagets_disease	OCDO:0000490	manifestation of Paget disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_pancreatic_disease	OCDO:0000491	manifestation of pancreatic disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_pephigus	OCDO:0000492	manifestation of pemphigus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_peptic_ulcer_disease	OCDO:0000493	manifestation of peptic ulcer disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_periarteritis_nodosa	OCDO:0000494	manifestation of periarteritis nodosa	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_phacomatoses	OCDO:0000495	manifestation of phacomatoses	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_pharyngoconjunctival_fever	OCDO:0000496	manifestation of pharyngoconjunctival fever	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_pneumonia	OCDO:0000497	manifestation of pneumonia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_pre-eclampsia	OCDO:0000498	manifestation of pre-eclampsia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_pseudoxanthoma_elasticum	OCDO:0000499	manifestation of pseudoxanthoma elasticum	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_psoriasis	OCDO:0000500	manifestation of psoriasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_pulmonary_disease	OCDO:0000501	manifestation of pulmonary disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_reactive_arthritis	OCDO:0000502	manifestation of reactive arthritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_regional_enteritis	OCDO:0000503	manifestation of regional enteritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_relapsing_polychondritis	OCDO:0000504	manifestation of relapsing polychondritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_renal_disease	OCDO:0000505	manifestation of renal disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_renal_transplantation	OCDO:0000506	manifestation of renal transplantation	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_rheumatoid_arthritis	OCDO:0000507	manifestation of rheumatoid arthritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_ring-d_syndrome	OCDO:0000508	manifestation of ring-d syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_rubella	OCDO:0000509	manifestation of rubella	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_rubeola	OCDO:0000510	manifestation of rubeola	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_sarcoidosis	OCDO:0000511	manifestation of sarcoidosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_schmid-fraccaro_syndrome	OCDO:0000512	manifestation of Schmid-Fraccaro syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_scleroderma	OCDO:0000513	manifestation of scleroderma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_septicemia_bacterial_metstatic_endophthalmitis	OCDO:0000514	manifestation of septicemia bacterial metastatic endophthalmitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_sickle_cell_attack	OCDO:0000515	manifestation of sickle cell attack	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_skin_and_mucous_membrane_disease	OCDO:0000516	manifestation of skin and mucous membrane disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_streptothrix	OCDO:0000517	manifestation of streptothrix	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_syphilis	OCDO:0000518	manifestation of syphilis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_systemic_bacterial_infection	OCDO:0000519	manifestation of systemic bacterial infection	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_systemic_fungal_infection	OCDO:0000520	manifestation of systemic fungal infection	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_systemic_lupus_erythematosus	OCDO:0000521	manifestation of systemic lupus erythematosus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_systemic_protozoal_infection	OCDO:0000522	manifestation of systemic protozoal infection	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_systemic_viral_infection	OCDO:0000523	manifestation of systemic viral infection	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_temporal_arteritis	OCDO:0000524	manifestation of temporal arteritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_thromboangiitis_obliterans	OCDO:0000525	manifestation of thromboangiitis obliterans	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_thrombosis	OCDO:0000526	manifestation of thrombosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_toxocariasis	OCDO:0000527	manifestation of toxocariasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_toxoplasmosis	OCDO:0000528	manifestation of toxoplasmosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_trichinosis	OCDO:0000529	manifestation of trichinosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_trisomy_13	OCDO:0000530	manifestation of trisomy 13	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_trisomy_18	OCDO:0000531	manifestation of trisomy 18	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_trisomy_21	OCDO:0000532	manifestation of trisomy 21	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_tuberculosis	OCDO:0000533	manifestation of tuberculosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_tuberous_sclerosis	OCDO:0000534	manifestation of tuberous sclerosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_tularemia	OCDO:0000535	manifestation of tularemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_turners_syndrome	OCDO:0000536	manifestation of Turner syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_use_of_hormonal_contraception	OCDO:0000537	manifestation of use of hormonal contraception	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_vaccinia	OCDO:0000538	manifestation of vaccinia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_varicella	OCDO:0000539	manifestation of varicella	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_variola	OCDO:0000540	manifestation of variola	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_vitamin_A_deficiency	OCDO:0000541	manifestation of vitamin A deficiency	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_vitamin_B_deficiency	OCDO:0000542	manifestation of vitamin B deficiency	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_vitamin_C_deficiency	OCDO:0000543	manifestation of vitamin C deficiency	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_vogt-koyanagi-harada_syndrome	OCDO:0000544	manifestation of Vogt-Koyanagi-Harada syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_weill-marchesani_syndrome	OCDO:0000545	manifestation of Weill-Marchesani syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_whipples_disease	OCDO:0000546	manifestation of Whipple disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_wilms_tumor	OCDO:0000547	manifestation of Wilms tumor	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_wilsons_disease	OCDO:0000548	manifestation of Wilson disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_wyburn-mason_syndrome	OCDO:0000549	manifestation of Wyburn-Mason syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#manifestation_of_xeroderma_pigmentosum	OCDO:0000550	manifestation of xeroderma pigmentosum	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestatino_of_vitamin_B_deficiency	OCDO:0000551	ocular manifestation of vitamin B deficiency	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_acne_rosacea	OCDO:0000552	ocular manifestation of acne rosacea	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_actinomyces	OCDO:0000553	ocular manifestation of actinomyces	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_addisons_disease	OCDO:0000554	ocular manifestation of Addison disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_albinism	OCDO:0000555	ocular manifestation of albinism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_albrights_disease	OCDO:0000556	ocular manifestation of Albright disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_alcoholism	OCDO:0000557	ocular manifestation of alcoholism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_alkaptonuria	OCDO:0000558	ocular manifestation of alkaptonuria	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_alports_syndrome	OCDO:0000559	ocular manifestation of Alport syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_amyloidosis	OCDO:0000560	ocular manifestation of amyloidosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_anemia	OCDO:0000561	ocular manifestation of anemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_angiomatosis_retinae	OCDO:0000562	ocular manifestation of angiomatosis retinae	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_ankylosing_spondylitis	OCDO:0000563	ocular manifestation of ankylosing spondylitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_aortic_arch_syndrome	OCDO:0000564	ocular manifestation of aortic arch syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_apert_syndrome	OCDO:0000565	ocular manifestation of Apert syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_arterial_spasm	OCDO:0000566	ocular manifestation of arterial spasm	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_arteriosclerosis	OCDO:0000567	ocular manifestation of arteriosclerosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_asthma	OCDO:0000568	ocular manifestation of asthma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_ataxia_telangiectasia	OCDO:0000569	ocular manifestation of ataxia telangiectasia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_atopic_dermatitis	OCDO:0000570	ocular manifestation of atopic dermatitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_azotemia	OCDO:0000571	ocular manifestation of azotemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_behcets_disease	OCDO:0000572	ocular manifestation of Behcet disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_bronchiectasis	OCDO:0000573	ocular manifestation of bronchiectasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_bronchogenic_carcinoma	OCDO:0000574	ocular manifestation of bronchogenic carcinoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_brucellosis	OCDO:0000575	ocular manifestation of brucellosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_candida_albicans	OCDO:0000576	ocular manifestation of Candida albicans	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_carcinoma	OCDO:0000577	ocular manifestation of carcinoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cardia_myxoma	OCDO:0000578	ocular manifestation of cardiac myxoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_carotid_artery_disease	OCDO:0000579	ocular manifestation of carotid artery disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_central_retinal_artery_occlusion	OCDO:0000580	ocular manifestation of central retinal artery occlusion	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_chedial-higashi_syndrome	OCDO:0000581	ocular manifestation of Chediak-Higashi syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cicatricial_pemphigoid	OCDO:0000582	ocular manifestation of cicatricial pemphigoid	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cilioptahic_genetic_syndrome	OCDO:0000583	ocular manifestation of ciliopathic genetic syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_coccidoidmycosis	OCDO:0000584	ocular manifestation of coccidioidomycosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_conradis_syndrome	OCDO:0000585	ocular manifestation of Conradi syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cranial_arteritis	OCDO:0000586	ocular manifestation of cranial arteritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_craniofacial_syndrome	OCDO:0000587	ocular manifestation of craniofacial syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cri-du_chat_syndrome	OCDO:0000588	ocular manifestation of cri-du-chat syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_crohns_disease	OCDO:0000589	ocular manifestation of Crohn disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cryptococcus	OCDO:0000590	ocular manifestation of cryptococcus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cushings_disease	OCDO:0000591	ocular manifestation of Cushing disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cystic_fibrosis_of_the_pancreas	OCDO:0000592	ocular manifestation of cystic fibrosis of the pancreas	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cysticercosis	OCDO:0000593	ocular manifestation of cysticercosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cystinosis	OCDO:0000594	ocular manifestation of cystinosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_cytomegalic_inclusion_disease	OCDO:0000595	ocular manifestation of cytomegalic inclusion disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_deletion_of_chromosome_18	OCDO:0000596	ocular manifestation of deletion of chromosome 18	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_deletion_of_long_arm_of_chromosome_18	OCDO:0000597	ocular manifestation of deletion of long arm of chromosome 18	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_dermatomyositis	OCDO:0000598	ocular manifestation of dermatomyositis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_diabetes_millitus	OCDO:0000599	ocular manifestation of diabetes mellitus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_diptheria	OCDO:0000600	ocular manifestation of diphtheria	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_echniococcosis	OCDO:0000601	ocular manifestation of echinococcosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_ehlers-danlos_syndrome	OCDO:0000602	ocular manifestation of Ehlers-Danlos syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_emboli_and_thrombi	OCDO:0000603	ocular manifestation of emboli and thrombi	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_emhysema	OCDO:0000604	ocular manifestation of emphysema	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_encephalotrigeminal_angiomatosis	OCDO:0000605	ocular manifestation of encephalotrigeminal angiomatosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_endocarditis	OCDO:0000606	ocular manifestation of endocarditis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_epidemic_keratoconjunctivitis	OCDO:0000607	ocular manifestation of epidemic keratoconjunctivitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_epidermis_bullosa	OCDO:0000608	ocular manifestation of epidermolysis bullosa	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_erythema_multiforme	OCDO:0000609	ocular manifestation of erythema multiforme	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_fabrys_disease	OCDO:0000610	ocular manifestation of Fabry disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_facial_deformity_syndrome	OCDO:0000611	ocular manifestation of facial deformity syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_galactosemia	OCDO:0000612	ocular manifestation of galactosemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_gauchers_disease	OCDO:0000613	ocular manifestation of Gaucher disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_goltz-gorlin_syndrome	OCDO:0000614	ocular manifestation of Goltz-Gorlin syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_gonorrhea	OCDO:0000615	ocular manifestation of gonorrhea	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_gout	OCDO:0000616	ocular manifestation of gout	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_granulomatosis_with_polyangiitis	OCDO:0000617	ocular manifestation of granulomatosis with polyangiitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_hemochromatosis	OCDO:0000618	ocular manifestation of hemochromatosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_hereditary_telangiectasia	OCDO:0000619	ocular manifestation of hereditary telangiectasia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_herpes_simplex	OCDO:0000620	ocular manifestation of herpes simplex	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_herpes_zoster	OCDO:0000621	ocular manifestation of herpes zoster	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_histiocytosis	OCDO:0000622	ocular manifestation of histiocytosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_histoplasmosis	OCDO:0000623	ocular manifestation of histoplasmosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_homocystinuria	OCDO:0000624	ocular manifestation of homocystinuria	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_human_immunodeficiency_virus	OCDO:0000625	ocular manifestation of human immunodeficiency virus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_hyperparathyroidism	OCDO:0000626	ocular manifestation of hyperparathyroidism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_hypertension	OCDO:0000627	ocular manifestation of hypertension	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_hyperthyroidism	OCDO:0000628	ocular manifestation of hyperthyroidism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_hypervitaminosis_A_B_and_D	OCDO:0000629	ocular manifestation of hypervitaminosis A B and D	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_hypoparathyroidism	OCDO:0000630	ocular manifestation of hypoparathyroidism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_hypothyroidism	OCDO:0000631	ocular manifestation of hypothyroidism	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_ichthyosis	OCDO:0000632	ocular manifestation of ichthyosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_inclusion_conjunctivitis	OCDO:0000633	ocular manifestation of inclusion conjunctivitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_incontinentia_pigmenti	OCDO:0000634	ocular manifestation of incontinentia pigmenti	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_infectious_mononucleosis	OCDO:0000635	ocular manifestation of infectious mononucleosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_influenza	OCDO:0000636	ocular manifestation of influenza	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_leprosy	OCDO:0000637	ocular manifestation of leprosy	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_leukemia	OCDO:0000638	ocular manifestation of leukemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_lipidoses	OCDO:0000639	ocular manifestation of lipidoses	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_liver_disease	OCDO:0000640	ocular manifestation of liver disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_loiasis	OCDO:0000641	ocular manifestation of loiasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_lowes_syndrome	OCDO:0000642	ocular manifestation of Lowe syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_lyme_disease	OCDO:0000643	ocular manifestation of Lyme disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_lymphogranuloma_venereum	OCDO:0000644	ocular manifestation of lymphogranuloma venereum	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_lymphoma	OCDO:0000645	ocular manifestation of lymphoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_malaria	OCDO:0000646	ocular manifestation of malaria	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_malnutrition	OCDO:0000647	ocular manifestation of malnutrition	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_marfans_syndrome	OCDO:0000648	ocular manifestation of Marfan syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_metastatic_fungal_endophthalmitis	OCDO:0000649	ocular manifestation of metastatic fungal endophthalmitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_mucopolycaccharidosis	OCDO:0000650	ocular manifestation of mucopolysaccharidosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_mudullary_cystic_disease	OCDO:0000651	ocular manifestation of medullary cystic disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_mumps	OCDO:0000652	ocular manifestation of mumps	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_muscular_dystrophy_disorder	OCDO:0000653	ocular manifestation of muscular dystrophy disorder	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_myasthenia_gravis	OCDO:0000654	ocular manifestation of myasthenia gravis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_myxoma	OCDO:0000655	ocular manifestation of myxoma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_neimann-pick_disease	OCDO:0000656	ocular manifestation of Niemann-Pick disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_nephrotic_syndrome	OCDO:0000657	ocular manifestation of nephrotic syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_neurofibromatosis	OCDO:0000658	ocular manifestation of neurofibromatosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_nevus_of_ota	OCDO:0000659	ocular manifestation of nevus of Ota	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_onchocerciassis	OCDO:0000660	ocular manifestation of onchocerciasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_osteogenesis	OCDO:0000661	ocular manifestation of osteogenesis imperfecta	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_pagets_disease	OCDO:0000662	ocular manifestation of Paget disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_pancreatic_disease	OCDO:0000663	ocular manifestation of pancreatic disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_pephigus	OCDO:0000664	ocular manifestation of pemphigus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_peptic_ulcer_disease	OCDO:0000665	ocular manifestation of peptic ulcer disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_periarteritis	OCDO:0000666	ocular manifestation of periarteritis nodosa	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_pharyngoconjunctival_fever	OCDO:0000667	ocular manifestation of pharyngoconjunctival fever	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_pneumonia	OCDO:0000668	ocular manifestation of pneumonia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_pre-eclampsia	OCDO:0000669	ocular manifestation of pre-eclampsia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_pseudoxanthoma_elasticum	OCDO:0000670	ocular manifestation of pseudoxanthoma elasticum	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_psoriasis	OCDO:0000671	ocular manifestation of psoriasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_reactive_arthritis	OCDO:0000672	ocular manifestation of reactive arthritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_regional_enteritis	OCDO:0000673	ocular manifestation of regional enteritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_relapsing_polychondritis	OCDO:0000674	ocular manifestation of relapsing polychondritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_renal_transplantation	OCDO:0000675	ocular manifestation of renal transplantation	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_rheumatoid_arthritis	OCDO:0000676	ocular manifestation of rheumatoid arthritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_ring-d_syndrome	OCDO:0000677	ocular manifestation of ring-d syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_rubella	OCDO:0000678	ocular manifestation of rubella	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_rubeola	OCDO:0000679	ocular manifestation of rubeola	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_sarcoidosis	OCDO:0000680	ocular manifestation of sarcoidosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_schmid-fraccaro_syndrome	OCDO:0000681	ocular manifestation of Schmid-Fraccaro syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_scleroderma	OCDO:0000682	ocular manifestation of scleroderma	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_septicemia_bacterial_metstatic_endophthalmitis	OCDO:0000683	ocular manifestation of septicemia bacterial metastatic endophthalmitis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_sickle_cell_attack	OCDO:0000684	ocular manifestation of sickle cell attack	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_stevens-johnson_syndrome	OCDO:0000685	ocular manifestation of Stevens-Johnson syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_streptothrix	OCDO:0000686	ocular manifestation of streptothrix	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_syphilis	OCDO:0000687	ocular manifestation of syphilis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_systemic_lupus_erythematosus	OCDO:0000688	ocular manifestation of systemic lupus erythematosus	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_temporal_arteritis	OCDO:0000689	ocular manifestation of temporal arteritis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_thromboangiitis_obliertans	OCDO:0000690	ocular manifestation of thromboangiitis obliterans	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_thrombosis	OCDO:0000691	ocular manifestation of thrombosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_toxocariasis	OCDO:0000692	ocular manifestation of toxocariasis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_toxoplasmosis	OCDO:0000693	ocular manifestation of toxoplasmosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_trichinosis	OCDO:0000694	ocular manifestation of trichinosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_trisomy_13	OCDO:0000695	ocular manifestation of trisomy 13	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_trisomy_18	OCDO:0000696	ocular manifestation of trisomy 18	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_trisomy_21	OCDO:0000697	ocular manifestation of trisomy 21	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_tuberculosis	OCDO:0000698	ocular manifestation of tuberculosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_tuberous_sclerosis	OCDO:0000699	ocular manifestation of tuberous sclerosis	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_tularemia	OCDO:0000700	ocular manifestation of tularemia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_turners_syndrome	OCDO:0000701	ocular manifestation of Turner syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_use_of_hormonoal_contraception	OCDO:0000702	ocular manifestation of use of hormonal contraception	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_vaccinia	OCDO:0000703	ocular manifestation of vaccinia	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_varicella	OCDO:0000704	ocular manifestation of varicella	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_variola	OCDO:0000705	ocular manifestation of variola	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_vitamin_A_deficiency	OCDO:0000706	ocular manifestation of vitamin A deficiency	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_vitamin_C_deficiency	OCDO:0000707	ocular manifestation of vitamin C deficiency	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_vogt-koyanagi-harada_syndrome	OCDO:0000708	ocular manifestation of Vogt-Koyanagi-Harada syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_weill-marchesani_syndrome	OCDO:0000709	ocular manifestation of Weill-Marchesani syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_whipples_disease	OCDO:0000710	ocular manifestation of Whipple disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_wilms_tumor	OCDO:0000711	ocular manifestation of Wilms tumor	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_wilsons_disease	OCDO:0000712	ocular manifestation of Wilson disease	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_wyburn-mason_syndrome	OCDO:0000713	ocular manifestation of Wyburn-Mason syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestation_of_xeroderma_pigmentosum	OCDO:0000714	ocular manifestation of xeroderma pigmentosum	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#ocular_manifestion_of_monosomy-g_syndrome	OCDO:0000715	ocular manifestation of monosomy-g syndrome	2015 placeholder	true
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#retinopathy	OCDO:0000716	disease of retinopathy	2015 placeholder	false
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#retinopathy_of_prematurity	OCDO:0000717	retinopathy of prematurity	2015 placeholder	false
+http://www.semanticweb.org/ontologies/2014/8/ODO_merged_2#trachoma	OCDO:0000718	trachoma	2015 placeholder	true
