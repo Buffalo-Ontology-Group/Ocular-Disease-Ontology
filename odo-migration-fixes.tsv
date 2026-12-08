@@ -1,0 +1,117 @@
+kind	id	before	after
+label	OCDO:0000011	x-linked retinoschisis	X-linked retinoschisis
+label	OCDO:0000029	glaucoma associated with hereditary of familial diseases	glaucoma associated with hereditary or familial diseases
+label	OCDO:0000091	anaridia	aniridia
+label	OCDO:0000139	equitorial staphyloma	equatorial staphyloma
+label	OCDO:0000151	descemet membrane and endothelial dystrophies	Descemet membrane and endothelial dystrophies
+label	OCDO:0000171	Meesman corneal dystrophy	Meesmann corneal dystrophy
+label	OCDO:0000234	x-linked endothelial corneal dystrophy	X-linked endothelial corneal dystrophy
+label	OCDO:0000239	pre-descemet corneal dystrophy	pre-Descemet corneal dystrophy
+label	OCDO:0000254	phacolytic glaucoma due to pachotoxic meshwork blockage	phacolytic glaucoma due to phacotoxic meshwork blockage
+label	OCDO:0000351	descemet membrane disorder	Descemet membrane disorder
+label	OCDO:0000368	manifestaiton of stevens-johnson syndrome	manifestation of Stevens-Johnson syndrome
+label	OCDO:0000371	manifestation of addisons disease	manifestation of Addison disease
+label	OCDO:0000373	manifestation of albrights disease	manifestation of Albright disease
+label	OCDO:0000376	manifestation of alports syndrome	manifestation of Alport syndrome
+label	OCDO:0000382	manifestation of apert syndrome	manifestation of Apert syndrome
+label	OCDO:0000389	manifestation of behcets disease	manifestation of Behcet disease
+label	OCDO:0000393	manifestation of candida albicans	manifestation of Candida albicans
+label	OCDO:0000395	manifestation of cardia myxoma	manifestation of cardiac myxoma
+label	OCDO:0000400	manifestation of chedial-higashi syndrome	manifestation of Chediak-Higashi syndrome
+label	OCDO:0000404	manifestation of coccidoidmycosis	manifestation of coccidioidomycosis
+label	OCDO:0000406	manifestation of conradis syndrome	manifestation of Conradi syndrome
+label	OCDO:0000409	manifestation of cri-du chat syndrome	manifestation of cri-du-chat syndrome
+label	OCDO:0000410	manifestation of crohns disease	manifestation of Crohn disease
+label	OCDO:0000412	manifestation of cushings disease	manifestation of Cushing disease
+label	OCDO:0000420	manifestation of diabetes millitus	manifestation of diabetes mellitus
+label	OCDO:0000421	manifestation of diptheria	manifestation of diphtheria
+label	OCDO:0000423	manifestation of ehlers-danlos syndrome	manifestation of Ehlers-Danlos syndrome
+label	OCDO:0000425	manifestation of emhysema	manifestation of emphysema
+label	OCDO:0000430	manifestation of epidermis bullosa	manifestation of epidermolysis bullosa
+label	OCDO:0000432	manifestation of fabrys disease	manifestation of Fabry disease
+label	OCDO:0000436	manifestation of gauchers disease	manifestation of Gaucher disease
+label	OCDO:0000437	manifestation of goltz-gorlin syndrome	manifestation of Goltz-Gorlin syndrome
+label	OCDO:0000466	manifestation of lowes syndrome	manifestation of Lowe syndrome
+label	OCDO:0000467	manifestation of lyme disease	manifestation of Lyme disease
+label	OCDO:0000472	manifestation of marfans syndrome	manifestation of Marfan syndrome
+label	OCDO:0000476	manifestation of mucopolycaccharidosis	manifestation of mucopolysaccharidosis
+label	OCDO:0000477	manifestation of mudullary cystic disease	manifestation of medullary cystic disease
+label	OCDO:0000478	manifestation of mups	manifestation of mumps
+label	OCDO:0000486	manifestation of nevus of ota	manifestation of nevus of Ota
+label	OCDO:0000487	manifestation of niemann-pick disease	manifestation of Niemann-Pick disease
+label	OCDO:0000488	manifestation of onchocerciassis	manifestation of onchocerciasis
+label	OCDO:0000490	manifestation of pagets disease	manifestation of Paget disease
+label	OCDO:0000492	manifestation of pephigus	manifestation of pemphigus
+label	OCDO:0000512	manifestation of schmid-fraccaro syndrome	manifestation of Schmid-Fraccaro syndrome
+label	OCDO:0000514	manifestation of septicemia bacterial metstatic endophthalmitis	manifestation of septicemia bacterial metastatic endophthalmitis
+label	OCDO:0000536	manifestation of turners syndrome	manifestation of Turner syndrome
+label	OCDO:0000544	manifestation of vogt-koyanagi-harada syndrome	manifestation of Vogt-Koyanagi-Harada syndrome
+label	OCDO:0000545	manifestation of weill-marchesani syndrome	manifestation of Weill-Marchesani syndrome
+label	OCDO:0000546	manifestation of whipples disease	manifestation of Whipple disease
+label	OCDO:0000547	manifestation of wilms tumor	manifestation of Wilms tumor
+label	OCDO:0000548	manifestation of wilsons disease	manifestation of Wilson disease
+label	OCDO:0000549	manifestation of wyburn-mason syndrome	manifestation of Wyburn-Mason syndrome
+label	OCDO:0000551	ocular manifestatino of vitamin B deficiency	ocular manifestation of vitamin B deficiency
+label	OCDO:0000554	ocular manifestation of addisons disease	ocular manifestation of Addison disease
+label	OCDO:0000556	ocular manifestation of albrights disease	ocular manifestation of Albright disease
+label	OCDO:0000559	ocular manifestation of alports syndrome	ocular manifestation of Alport syndrome
+label	OCDO:0000565	ocular manifestation of apert syndrome	ocular manifestation of Apert syndrome
+label	OCDO:0000572	ocular manifestation of behcets disease	ocular manifestation of Behcet disease
+label	OCDO:0000576	ocular manifestation of candida albicans	ocular manifestation of Candida albicans
+label	OCDO:0000578	ocular manifestation of cardia myxoma	ocular manifestation of cardiac myxoma
+label	OCDO:0000581	ocular manifestation of chedial-higashi syndrome	ocular manifestation of Chediak-Higashi syndrome
+label	OCDO:0000583	ocular manifestation of cilioptahic genetic syndrome	ocular manifestation of ciliopathic genetic syndrome
+label	OCDO:0000584	ocular manifestation of coccidoidmycosis	ocular manifestation of coccidioidomycosis
+label	OCDO:0000585	ocular manifestation of conradis syndrome	ocular manifestation of Conradi syndrome
+label	OCDO:0000588	ocular manifestation of cri-du chat syndrome	ocular manifestation of cri-du-chat syndrome
+label	OCDO:0000589	ocular manifestation of crohns disease	ocular manifestation of Crohn disease
+label	OCDO:0000591	ocular manifestation of cushings disease	ocular manifestation of Cushing disease
+label	OCDO:0000599	ocular manifestation of diabetes millitus	ocular manifestation of diabetes mellitus
+label	OCDO:0000600	ocular manifestation of diptheria	ocular manifestation of diphtheria
+label	OCDO:0000601	ocular manifestation of echniococcosis	ocular manifestation of echinococcosis
+label	OCDO:0000602	ocular manifestation of ehlers-danlos syndrome	ocular manifestation of Ehlers-Danlos syndrome
+label	OCDO:0000604	ocular manifestation of emhysema	ocular manifestation of emphysema
+label	OCDO:0000608	ocular manifestation of epidermis bullosa	ocular manifestation of epidermolysis bullosa
+label	OCDO:0000610	ocular manifestation of fabrys disease	ocular manifestation of Fabry disease
+label	OCDO:0000613	ocular manifestation of gauchers disease	ocular manifestation of Gaucher disease
+label	OCDO:0000614	ocular manifestation of goltz-gorlin syndrome	ocular manifestation of Goltz-Gorlin syndrome
+label	OCDO:0000642	ocular manifestation of lowes syndrome	ocular manifestation of Lowe syndrome
+label	OCDO:0000643	ocular manifestation of lyme disease	ocular manifestation of Lyme disease
+label	OCDO:0000648	ocular manifestation of marfans syndrome	ocular manifestation of Marfan syndrome
+label	OCDO:0000650	ocular manifestation of mucopolycaccharidosis	ocular manifestation of mucopolysaccharidosis
+label	OCDO:0000651	ocular manifestation of mudullary cystic disease	ocular manifestation of medullary cystic disease
+label	OCDO:0000656	ocular manifestation of neimann-pick disease	ocular manifestation of Niemann-Pick disease
+label	OCDO:0000659	ocular manifestation of nevus of ota	ocular manifestation of nevus of Ota
+label	OCDO:0000660	ocular manifestation of onchocerciassis	ocular manifestation of onchocerciasis
+label	OCDO:0000661	ocular manifestation of osteogenesis	ocular manifestation of osteogenesis imperfecta
+label	OCDO:0000662	ocular manifestation of pagets disease	ocular manifestation of Paget disease
+label	OCDO:0000664	ocular manifestation of pephigus	ocular manifestation of pemphigus
+label	OCDO:0000666	ocular manifestation of periarteritis	ocular manifestation of periarteritis nodosa
+label	OCDO:0000681	ocular manifestation of schmid-fraccaro syndrome	ocular manifestation of Schmid-Fraccaro syndrome
+label	OCDO:0000683	ocular manifestation of septicemia bacterial metstatic endophthalmitis	ocular manifestation of septicemia bacterial metastatic endophthalmitis
+label	OCDO:0000685	ocular manifestation of stevens-johnson syndrome	ocular manifestation of Stevens-Johnson syndrome
+label	OCDO:0000690	ocular manifestation of thromboangiitis obliertans	ocular manifestation of thromboangiitis obliterans
+label	OCDO:0000701	ocular manifestation of turners syndrome	ocular manifestation of Turner syndrome
+label	OCDO:0000702	ocular manifestation of use of hormonoal contraception	ocular manifestation of use of hormonal contraception
+label	OCDO:0000708	ocular manifestation of vogt-koyanagi-harada syndrome	ocular manifestation of Vogt-Koyanagi-Harada syndrome
+label	OCDO:0000709	ocular manifestation of weill-marchesani syndrome	ocular manifestation of Weill-Marchesani syndrome
+label	OCDO:0000710	ocular manifestation of whipples disease	ocular manifestation of Whipple disease
+label	OCDO:0000711	ocular manifestation of wilms tumor	ocular manifestation of Wilms tumor
+label	OCDO:0000712	ocular manifestation of wilsons disease	ocular manifestation of Wilson disease
+label	OCDO:0000713	ocular manifestation of wyburn-mason syndrome	ocular manifestation of Wyburn-Mason syndrome
+label	OCDO:0000715	ocular manifestion of monosomy-g syndrome	ocular manifestation of monosomy-g syndrome
+synonym	OCDO:0000104	obo:synonym "hypermature cataract"	oboInOwl:hasBroadSynonym "hypermature cataract"
+synonym	OCDO:0000136	obo:synonym "keratoconjunctivitis sicca"	oboInOwl:hasExactSynonym "keratoconjunctivitis sicca"
+synonym	OCDO:0000139	obo:synonym "scleral staphyloma"	oboInOwl:hasBroadSynonym "scleral staphyloma"
+synonym	OCDO:0000213	obo:synonym "ocular melanoma"	oboInOwl:hasRelatedSynonym "ocular melanoma"
+synonym	OCDO:0000213	obo:synonym "uvueal melanoma"	oboInOwl:hasNarrowSynonym "uveal melanoma"
+synonym	OCDO:0000232	obo:synonym "diffuse episcleritis"	oboInOwl:hasNarrowSynonym "diffuse episcleritis"
+synonym	OCDO:0000251	obo:synonym "iritis"	oboInOwl:hasNarrowSynonym "iritis"
+logical definition removed	OCDO:0000213	EquivalentClasses(<OCDO_0000213> ObjectIntersectionOf(<OCDO_0000038> ObjectSomeValuesFrom(<BFO_0000113> <OCDO_0000365>)))	(kept: SubClassOf uveal disease)
+anatomy	FMA:67390	Vitreous humor proper	UBERON:0001797 vitreous humor (1 axiom(s))
+definition removed	OCDO:0000069	"A physical condition of the pupil that affects the structure or function of the eye ..." (generic pupil-disorder text)	
+definition removed	OCDO:0000069	"Argyll Robertson pupil is a pupil disease that manifests with defective sympathetic innervation to one side of the face." (describes Horner syndrome)	
+definition added	OCDO:0000069		"Argyll Robertson pupil is a pupil disease that is characterized by a small pupil, the absence of a pupillary light reflex and the retention of a normal pupillary near response." (adapted from DOID:14523)
+definition source	OCDO:0000069	http://www.ncbi.nlm.nih.gov/mesh?term=Argyll%20Robertson%20Pupil%20	DOID:14523
+comment trimmed	OCDO:0000069	copied MeSH "Pupil Disorders" scope note + editor note	editor note only
+definition removed	OCDO:0000207	"A firm painless nodular swelling ... in dogs ..." (veterinary definition)	
