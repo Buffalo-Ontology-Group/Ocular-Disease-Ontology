@@ -1,0 +1,33 @@
+id: ocdo
+title: "Ocular Disease Ontology"
+github_org: Buffalo-Ontology-Group
+git_main_branch: main
+repo: Ocular-Disease-Ontology
+license: https://creativecommons.org/licenses/by/4.0/
+description: "A bespoke ontology relating to diseases of the eye and related systems."
+uribase: http://purl.obolibrary.org/obo
+edit_format: owl
+release_artefacts:
+  - base
+  - full
+  - simple
+primary_release: full
+export_formats:
+  - owl
+  - obo
+  - json
+namespaces:
+  - http://purl.obolibrary.org/obo/OCDO_
+import_group:
+  products:
+    - id: bfo
+    - id: ro
+    - id: uberon
+    - id: hp
+    - id: mondo
+    - id: ogms
+robot_java_args: '-Xmx8G'
+documentation:
+  documentation_system: mkdocs
+ci:
+  - github_actions

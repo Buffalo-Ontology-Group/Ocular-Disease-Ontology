@@ -1,0 +1,11 @@
+fma_id	fma_label	uberon_id	uberon_label	basis
+FMA:55605	Lacrimal apparatus	UBERON:0001750	lacrimal apparatus	UBERON xref (release 2026-11-05)
+FMA:58238	Cornea	UBERON:0000964	cornea	UBERON xref (release 2026-11-05)
+FMA:58241	Lens	UBERON:0000965	lens of camera-type eye	UBERON xref (release 2026-11-05)
+FMA:58252	Pupil	UBERON:0001771	pupil	UBERON xref (release 2026-11-05)
+FMA:58269	Sclera	UBERON:0001773	sclera	UBERON xref (release 2026-11-05)
+FMA:58298	Choroid	UBERON:0001776	optic choroid	UBERON xref (release 2026-11-05)
+FMA:58301	Retina	UBERON:0000966	retina	UBERON xref (release 2026-11-05)
+FMA:58306	Substantia propria of cornea	UBERON:0001777	substantia propria of cornea	UBERON xref (release 2026-11-05)
+FMA:58362	Episcleral layer of eyeball	UBERON:0010292	episcleral layer of eyeball	UBERON xref (release 2026-11-05)
+FMA:67390	Vitreous humor proper	UBERON:0001797	vitreous humor	Editor decision (no UBERON xref; UBERON:0001797 is xref FMA:58822)
