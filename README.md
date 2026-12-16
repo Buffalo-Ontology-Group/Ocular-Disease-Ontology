@@ -2,19 +2,17 @@
 ![Build Status](https://github.com/Buffalo-Ontology-Group/Ocular-Disease-Ontology/actions/workflows/qc.yml/badge.svg)
 # Ocular Disease Ontology
 
-Description: A bespoke ontology relating to diseases of the eye and related systems.
+The Ocular Disease Ontology (OCDO) represents diseases of the eye and related structures for clinical and research use. It groups many diseases by the anatomical structures they affect, such as the cornea, lens, and retina.
 
-More information can be found at http://obofoundry.org/ontology/ocdo
+Patrick Ray and Alexander Diehl introduced the original Ocular Disease Ontology (ODO) at ICBO 2013. The current ontology carries forward the 2015 ODO source under the `OCDO` identifier prefix. See the [2013 poster abstract](https://ceur-ws.org/Vol-1060/icbo2013_submission_67.pdf) and the [ODO migration notes](docs/odo-migration.md).
+
+See [How to cite OCDO](docs/cite.md) for citation guidance and related publications.
 
 ## Versions
 
 ### Stable release versions
 
-The latest version of the ontology can always be found at:
-
-http://purl.obolibrary.org/obo/ocdo.owl
-
-(note this will not show up until the request has been approved by obofoundry.org)
+The planned stable release IRI is `http://purl.obolibrary.org/obo/ocdo.owl`.
 
 ### Editors' version
 

@@ -10,7 +10,7 @@ The ontology's content came from an earlier project called ODO (Ocular Disease O
 | `ODO#Name` (name-based IRIs) | 42 | `OCDO_0000325`–`OCDO_0000366` |
 | 2015 placeholder classes (`semanticweb.org/.../ODO_merged_2#...`) | 352 | `OCDO_0000367`–`OCDO_0000718` |
 
-Each migrated class has a `dcterms:replaces` annotation that points to its old IRI. The full table is in [`src/mappings/odo-to-ocdo-ids.tsv`](../src/mappings/odo-to-ocdo-ids.tsv).
+Each migrated class has a `dcterms:replaces` annotation that points to its old IRI. See the [ODO-to-OCDO identifier mapping](https://github.com/Buffalo-Ontology-Group/Ocular-Disease-Ontology/blob/main/src/mappings/odo-to-ocdo-ids.tsv).
 
 349 of the 352 placeholders had no label. They were given labels generated from their old IRIs (underscores replaced by spaces) and the curation status `uncurated` (`IAO:0000124`).
 
@@ -31,7 +31,7 @@ Every change below is listed in [`odo-migration-fixes.tsv`](odo-migration-fixes.
 
 ## Changes to outside references
 
-- **Anatomy.** Ten FMA classes used in logical definitions were replaced with UBERON classes. Nine follow UBERON's own FMA cross-references. `FMA:67390` (*Vitreous humor proper*) has no cross-reference and was mapped by editor decision to `UBERON:0001797` (*vitreous humor*). See [`src/mappings/fma-to-uberon.tsv`](../src/mappings/fma-to-uberon.tsv).
+- **Anatomy.** Ten FMA classes used in logical definitions were replaced with UBERON classes. Nine follow UBERON's own FMA cross-references. `FMA:67390` (*Vitreous humor proper*) has no cross-reference and was mapped by editor decision to `UBERON:0001797` (*vitreous humor*). See the [FMA-to-Uberon mapping](https://github.com/Buffalo-Ontology-Group/Ocular-Disease-Ontology/blob/main/src/mappings/fma-to-uberon.tsv).
 - **Relation.** `BFO:0000052` (*inheres in*, BFO 1.1/2 draft) was replaced with `RO:0000052`.
 - **Metadata.** `dc:creator` (Dublin Core elements 1.1) was replaced with `dcterms:creator`, as ODK's QC checks require.
 - **OGMS.** OGMS was added as an import, because ODO classes use OGMS parents such as *disease*, *disorder* and *manifestation of a disease*.
