@@ -15,7 +15,7 @@ Import(<http://purl.obolibrary.org/obo/ocdo/imports/mondo_import.owl>)
 Import(<http://purl.obolibrary.org/obo/ocdo/imports/ogms_import.owl>)
 Import(<http://purl.obolibrary.org/obo/ocdo/imports/ro_import.owl>)
 Import(<http://purl.obolibrary.org/obo/ocdo/imports/uberon_import.owl>)
-Annotation(dcterms:description "A bespoke ontology relating to diseases of the eye and related systems.")
+Annotation(dcterms:description "The Ocular Disease Ontology (OCDO) represents diseases of the eye and related structures for clinical and research use.")
 Annotation(dcterms:license <https://creativecommons.org/licenses/by/4.0/>)
 Annotation(dcterms:title "Ocular Disease Ontology")
 

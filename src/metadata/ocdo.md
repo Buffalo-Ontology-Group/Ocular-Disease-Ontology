@@ -13,7 +13,7 @@ contact:
   email: 
   label: 
   github: 
-description: Ocular Disease Ontology is an ontology...
+description: The Ocular Disease Ontology (OCDO) represents diseases of the eye and related structures for clinical and research use.
 domain: stuff
 homepage: https://github.com/Buffalo-Ontology-Group/Ocular-Disease-Ontology
 products:
@@ -42,6 +42,5 @@ license:
 activity_status: active
 ---
 
-Enter a detailed description of your ontology here. You can use arbitrary markdown and HTML.
-You can also embed images too.
+OCDO groups many eye diseases by the anatomical structures they affect, such as the cornea, lens, and retina. It carries forward the 2015 source of the original Ocular Disease Ontology (ODO). Patrick Ray and Alexander Diehl introduced the original design at the 2013 International Conference on Biomedical Ontology. [Poster abstract](https://ceur-ws.org/Vol-1060/icbo2013_submission_67.pdf)
 

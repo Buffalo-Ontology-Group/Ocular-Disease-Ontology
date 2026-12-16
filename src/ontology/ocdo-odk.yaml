@@ -4,7 +4,7 @@ github_org: Buffalo-Ontology-Group
 git_main_branch: main
 repo: Ocular-Disease-Ontology
 license: https://creativecommons.org/licenses/by/4.0/
-description: "A bespoke ontology relating to diseases of the eye and related systems."
+description: "The Ocular Disease Ontology (OCDO) represents diseases of the eye and related structures for clinical and research use."
 uribase: http://purl.obolibrary.org/obo
 edit_format: owl
 release_artefacts:
